@@ -1,5 +1,7 @@
 # Safe-Zone Text Layout Checker
 
+[![CI](https://github.com/arghhub666/safe-zone-text-layout-checker/actions/workflows/ci.yml/badge.svg)](https://github.com/arghhub666/safe-zone-text-layout-checker/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![Agensi](https://img.shields.io/badge/Agensi-free_skill-7c3aed)](https://agensi.io/skills/safe-zone-text-layout-checker)
+
 A free AI-agent skill that checks on-screen text in vertical 9:16
 videos (1080 x 1920) against the areas Instagram Reels, TikTok, and
 YouTube Shorts cover with buttons, captions, and progress bars.
@@ -33,3 +35,19 @@ The margins are working values, not a platform guarantee. Apps move
 buttons without asking, so confirm one published video on a real
 phone before locking a series format around these numbers. The
 skill checks layouts; it does not edit or upload video.
+
+## What's inside
+
+This repository contains the complete free skill package:
+
+- `SKILL.md`
+- `scripts/check_layout.py`
+- `references/platform-zones.md`
+- `LICENSE` - MIT License
+- `.github/workflows/ci.yml` - automated checks that run on every push
+
+The same skill is also listed for free on Agensi: https://agensi.io/skills/safe-zone-text-layout-checker
+
+## License
+
+[MIT](LICENSE). Copyright (c) 2026 ARGH.
